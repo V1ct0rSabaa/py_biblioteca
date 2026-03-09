@@ -1,0 +1,9 @@
+controllers/__pycache__/biblioteca_controller.cpython-314.pyc
+models/__pycache__/autor.cpython-314.pyc
+views/__pycache__/cli_view.cpython-314.pyc
+models/__pycache__/estado_livro.cpython-314.pyc
+models/repositories/__pycache__/autor_repository.cpython-314.pyc
+models/repositories/__pycache__/livro_repository.cpython-314.pyc
+services/__pycache__/biblioteca_service.cpython-314.pyc
+models/__pycache__/livro.cpython-314.pyc
+.venv
